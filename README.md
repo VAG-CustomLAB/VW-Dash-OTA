@@ -30,15 +30,14 @@
 
 ### 2. Режим настройки сетки плиток (`EDIT TILES` — обновление v2.1)
 <img width="1052" height="645" alt="PAGE1 1" src="https://github.com/user-attachments/assets/a4e9d124-78d3-4ebe-b420-c79fc41a3412" />
-
+<img width="1054" height="657" alt="DSG TEMPERATUR" src="https://github.com/user-attachments/assets/9d14c534-9866-4e14-9916-bd535eaa1482" />
+<img width="1046" height="649" alt="NEW TEMS" src="https://github.com/user-attachments/assets/e35acce0-b796-4121-8142-239297219256" />
 
 ### 3. Контроль сажевого фильтра (`DPF`)
 <img width="1045" height="653" alt="DPF PAGE" src="https://github.com/user-attachments/assets/6eae3b40-9de6-4794-aa86-d0882ae4555b" />
 
-
 ### 4. Встроенная диагностика блоков (`DTC`)
 <img width="1040" height="646" alt="DTC" src="https://github.com/user-attachments/assets/2b716cd0-a7b8-4510-a2a2-cb83ff3b7793" />
-
 
 ### 5. Настройки, темы оформления и облачное обновление (`MENU`)
 <img width="1041" height="651" alt="MENU" src="https://github.com/user-attachments/assets/39c66ce0-667a-4bd6-a44d-1b4715cb02b2" />
