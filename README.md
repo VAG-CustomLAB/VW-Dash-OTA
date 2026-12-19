@@ -25,23 +25,23 @@
 ## Внешний вид интерфейса (Скриншоты)
 
 ### 1. Главный экран телеметрии (Турбина + 12 параметров)
-*<img width="1045" height="650" alt="PAGA 1" src="https://github.com/user-attachments/assets/de18a267-9f35-4741-aeeb-37df289bb31f" />
+<img width="1045" height="650" alt="PAGA 1" src="https://github.com/user-attachments/assets/de18a267-9f35-4741-aeeb-37df289bb31f" />
 
 
 ### 2. Режим настройки сетки плиток (`EDIT TILES` — обновление v2.1)
-*<img width="1052" height="645" alt="PAGE1 1" src="https://github.com/user-attachments/assets/a4e9d124-78d3-4ebe-b420-c79fc41a3412" />
+<img width="1052" height="645" alt="PAGE1 1" src="https://github.com/user-attachments/assets/a4e9d124-78d3-4ebe-b420-c79fc41a3412" />
 
 
 ### 3. Контроль сажевого фильтра (`DPF`)
-*<img width="1045" height="653" alt="DPF PAGE" src="https://github.com/user-attachments/assets/6eae3b40-9de6-4794-aa86-d0882ae4555b" />
+<img width="1045" height="653" alt="DPF PAGE" src="https://github.com/user-attachments/assets/6eae3b40-9de6-4794-aa86-d0882ae4555b" />
 
 
 ### 4. Встроенная диагностика блоков (`DTC`)
-*<img width="1040" height="646" alt="DTC" src="https://github.com/user-attachments/assets/2b716cd0-a7b8-4510-a2a2-cb83ff3b7793" />
+<img width="1040" height="646" alt="DTC" src="https://github.com/user-attachments/assets/2b716cd0-a7b8-4510-a2a2-cb83ff3b7793" />
 
 
 ### 5. Настройки, темы оформления и облачное обновление (`MENU`)
-*<img width="1041" height="651" alt="MENU" src="https://github.com/user-attachments/assets/39c66ce0-667a-4bd6-a44d-1b4715cb02b2" />
+<img width="1041" height="651" alt="MENU" src="https://github.com/user-attachments/assets/39c66ce0-667a-4bd6-a44d-1b4715cb02b2" />
 <img width="1049" height="648" alt="update fw" src="https://github.com/user-attachments/assets/cea3f824-310c-46e1-9153-c5edcfe026b0" />
 <img width="1051" height="650" alt="info" src="https://github.com/user-attachments/assets/d5497382-df38-4470-b44d-f98c7df73473" />
 
