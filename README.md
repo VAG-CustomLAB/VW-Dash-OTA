@@ -22,6 +22,22 @@
 ---
 
 ## 🔥 Что нового в версии v2.3 / What's New in Firmware v2.3
+<img width="801" height="478" alt="1" src="https://github.com/user-attachments/assets/b7f930f1-3a32-4013-b17e-7d531ea3722a" />
+<img width="802" height="482" alt="2" src="https://github.com/user-attachments/assets/36163bcc-8c50-49e3-b664-b08c355fc05c" />
+<img width="802" height="475" alt="4" src="https://github.com/user-attachments/assets/7c78050c-bcaa-4216-82bb-22812cf7f95d" />
+<img width="805" height="480" alt="DPF 2" src="https://github.com/user-attachments/assets/bef67e3a-b878-413c-ad37-61ec8cc449c7" />
+<img width="803" height="485" alt="DTC OK" src="https://github.com/user-attachments/assets/274726ba-85bc-4f1a-80c9-51e5554a11b6" />
+<img width="806" height="485" alt="DTC" src="https://github.com/user-attachments/assets/0dbfeabb-3969-4303-910b-1aa764a5be89" />
+<img width="789" height="478" alt="TEST OKK" src="https://github.com/user-attachments/assets/b5fd27b8-aeae-4c91-b03a-7496f3c5eea3" />
+<img width="799" height="480" alt="TEST LOOK" src="https://github.com/user-attachments/assets/53d1ea5b-d3e0-46fb-a414-677b44d5785f" />
+<img width="795" height="479" alt="MENU NEW UPLOAD" src="https://github.com/user-attachments/assets/9406d5f8-7747-4084-987d-f2be689a361e" />
+<img width="798" height="489" alt="INFO" src="https://github.com/user-attachments/assets/57890fc3-87db-40d4-97af-5a15737e24a6" />
+<img width="799" height="486" alt="SERVIS RESET OK" src="https://github.com/user-attachments/assets/09e3c9de-e6ca-4ae3-8bc5-75733b4caa27" />
+
+
+
+
+
 
 ### 1. 📊 150 живых каналов (100× Двигатель EDC17CP20 + 50× DSG DQ500)
 * **Расширенная база из 150 датчиков**, разделенная на **6 удобных категорий** (`ДВИГАТЕЛЬ`, `ТОПЛИВО`, `ТУРБО`, `DPF`, `DSG`, `ЭЛЕКТРО`).
