@@ -13,6 +13,43 @@
 
 ---
 ## История версий (Changelog)
+# 🚘 VAG_Custom LAB — Цифровая приборная панель и диагностическая система `FW v2.4 OTA`
+
+**Оборудование:** Waveshare ESP32-S3-Touch-LCD-7B (`1024×600 IPS`, `16MB Flash`, `8MB OPI PSRAM`)  
+**Целевая платформа:** VW Transporter / Multivan / Caravelle **T5.2 (2.0 TDI CCHA 103 кВт + 7-ступ. DSG DQ500 0BT + 4Motion)**  
+**Языки:** 🇨🇿 Čeština (полная диакритика UTF-8) | 🇬🇧 English | 🇷🇺 Русский  
+<img width="907" height="546" alt="TEST" src="https://github.com/user-attachments/assets/e807b93c-1776-44d0-b630-2b857ca425ab" />
+<img width="903" height="552" alt="TEST OK" src="https://github.com/user-attachments/assets/b27b3396-a5cd-4462-bca0-2f95c68c4a96" />
+<img width="912" height="549" alt="SERVIS RESET" src="https://github.com/user-attachments/assets/cf3887e4-ab1d-4fe9-ad28-1d5ea4bf6cc8" />
+<img width="915" height="548" alt="PEAK" src="https://github.com/user-attachments/assets/ab96581b-ec27-4cd0-b576-c81091f69e48" />
+<img width="906" height="541" alt="NEW SOTF" src="https://github.com/user-attachments/assets/542d9381-6335-46d7-b1ae-ef91fe043d8e" />
+<img width="904" height="543" alt="MENU" src="https://github.com/user-attachments/assets/869aefaa-23f1-490d-b2b9-9797a7e4979c" />
+<img width="908" height="539" alt="INFO PAGE" src="https://github.com/user-attachments/assets/d4b1d6d4-c627-459a-b44b-6effde304ba5" />
+<img width="912" height="548" alt="DTC OK" src="https://github.com/user-attachments/assets/b44693ee-8ba8-4263-94fe-1bc38e97bcc5" />
+<img width="907" height="548" alt="DTC 1111" src="https://github.com/user-attachments/assets/ae162abb-ab62-41b1-a09a-b7877569dddc" />
+<img width="909" height="539" alt="DPF REGENERACE" src="https://github.com/user-attachments/assets/af38af03-911b-468d-b0ee-ca3ce27d76a1" />
+<img width="901" height="550" alt="DPF REGEN 11" src="https://github.com/user-attachments/assets/2f8581e9-da00-4636-a3a6-e48d5c00c30b" />
+<img width="908" height="547" alt="DPF PAGE" src="https://github.com/user-attachments/assets/fa93fd97-7434-4ee2-ae62-0b29a1017a11" />
+<img width="903" height="541" alt="ALARM" src="https://github.com/user-attachments/assets/9b4a5cd2-af5b-453f-92df-73b4cd037f5f" />
+<img width="915" height="541" alt="ADAPTATINO" src="https://github.com/user-attachments/assets/44617a1e-17fe-4905-a168-ae2855fe9777" />
+<img width="916" height="549" alt="33" src="https://github.com/user-attachments/assets/6d6e4734-6bae-4e8f-8180-dcac4b82069b" />
+<img width="904" height="541" alt="22" src="https://github.com/user-attachments/assets/f03f2a13-968e-4060-8f7f-05403b34f132" />
+<img width="888" height="545" alt="11" src="https://github.com/user-attachments/assets/6ca33d8a-6418-4e5a-bff7-71b7b8693bf6" />
+<img width="904" height="543" alt="4" src="https://github.com/user-attachments/assets/0f038cd4-0521-4f26-9ca2-7cbe371b4e45" />
+<img width="911" height="538" alt="3" src="https://github.com/user-attachments/assets/80048dd1-4be7-4e2b-8b8b-34b55f4cc6e1" />
+<img width="907" height="536" alt="2" src="https://github.com/user-attachments/assets/08acee82-4106-4f9e-b1c3-0a7ea2c77e68" />
+<img width="911" height="545" alt="1" src="https://github.com/user-attachments/assets/18f5087c-d958-4570-a121-b3b745ed561d" />
+
+
+
+
+
+
+
+
+
+
+
 # 🚘 VAG_Custom LAB — Цифровая приборная панель и диагностическая система `FW v2.3 OTA`
 
 **Оборудование:** Waveshare ESP32-S3-Touch-LCD-7B (`1024×600 IPS`, `16MB Flash`, `8MB OPI PSRAM`)  
