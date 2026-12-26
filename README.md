@@ -18,27 +18,27 @@
 **Оборудование:** Waveshare ESP32-S3-Touch-LCD-7B (`1024×600 IPS`, `16MB Flash`, `8MB OPI PSRAM`)  
 **Целевая платформа:** VW Transporter / Multivan / Caravelle **T5.2 (2.0 TDI CCHA 103 кВт + 7-ступ. DSG DQ500 0BT + 4Motion)**  
 **Языки:** 🇨🇿 Čeština (полная диакритика UTF-8) | 🇬🇧 English | 🇷🇺 Русский  
-<img width="907" height="546" alt="TEST" src="https://github.com/user-attachments/assets/e807b93c-1776-44d0-b630-2b857ca425ab" />
-<img width="903" height="552" alt="TEST OK" src="https://github.com/user-attachments/assets/b27b3396-a5cd-4462-bca0-2f95c68c4a96" />
-<img width="912" height="549" alt="SERVIS RESET" src="https://github.com/user-attachments/assets/cf3887e4-ab1d-4fe9-ad28-1d5ea4bf6cc8" />
-<img width="915" height="548" alt="PEAK" src="https://github.com/user-attachments/assets/ab96581b-ec27-4cd0-b576-c81091f69e48" />
-<img width="906" height="541" alt="NEW SOTF" src="https://github.com/user-attachments/assets/542d9381-6335-46d7-b1ae-ef91fe043d8e" />
-<img width="904" height="543" alt="MENU" src="https://github.com/user-attachments/assets/869aefaa-23f1-490d-b2b9-9797a7e4979c" />
-<img width="908" height="539" alt="INFO PAGE" src="https://github.com/user-attachments/assets/d4b1d6d4-c627-459a-b44b-6effde304ba5" />
-<img width="912" height="548" alt="DTC OK" src="https://github.com/user-attachments/assets/b44693ee-8ba8-4263-94fe-1bc38e97bcc5" />
-<img width="907" height="548" alt="DTC 1111" src="https://github.com/user-attachments/assets/ae162abb-ab62-41b1-a09a-b7877569dddc" />
-<img width="909" height="539" alt="DPF REGENERACE" src="https://github.com/user-attachments/assets/af38af03-911b-468d-b0ee-ca3ce27d76a1" />
-<img width="901" height="550" alt="DPF REGEN 11" src="https://github.com/user-attachments/assets/2f8581e9-da00-4636-a3a6-e48d5c00c30b" />
-<img width="908" height="547" alt="DPF PAGE" src="https://github.com/user-attachments/assets/fa93fd97-7434-4ee2-ae62-0b29a1017a11" />
-<img width="903" height="541" alt="ALARM" src="https://github.com/user-attachments/assets/9b4a5cd2-af5b-453f-92df-73b4cd037f5f" />
-<img width="915" height="541" alt="ADAPTATINO" src="https://github.com/user-attachments/assets/44617a1e-17fe-4905-a168-ae2855fe9777" />
-<img width="916" height="549" alt="33" src="https://github.com/user-attachments/assets/6d6e4734-6bae-4e8f-8180-dcac4b82069b" />
-<img width="904" height="541" alt="22" src="https://github.com/user-attachments/assets/f03f2a13-968e-4060-8f7f-05403b34f132" />
-<img width="888" height="545" alt="11" src="https://github.com/user-attachments/assets/6ca33d8a-6418-4e5a-bff7-71b7b8693bf6" />
-<img width="904" height="543" alt="4" src="https://github.com/user-attachments/assets/0f038cd4-0521-4f26-9ca2-7cbe371b4e45" />
-<img width="911" height="538" alt="3" src="https://github.com/user-attachments/assets/80048dd1-4be7-4e2b-8b8b-34b55f4cc6e1" />
-<img width="907" height="536" alt="2" src="https://github.com/user-attachments/assets/08acee82-4106-4f9e-b1c3-0a7ea2c77e68" />
-<img width="911" height="545" alt="1" src="https://github.com/user-attachments/assets/18f5087c-d958-4570-a121-b3b745ed561d" />
+<img width="900" height="545" alt="TEST LOOK" src="https://github.com/user-attachments/assets/4d5bbe1a-66c2-4964-ad34-057fe3538fa9" />
+<img width="904" height="554" alt="SERVIS" src="https://github.com/user-attachments/assets/20a696eb-7d96-4ea9-99bd-0935cbdbbfb5" />
+<img width="911" height="540" alt="MENU" src="https://github.com/user-attachments/assets/10536316-ce32-4827-87cc-cc5c6e18951b" />
+<img width="911" height="549" alt="LOG BAT" src="https://github.com/user-attachments/assets/c445e847-59e3-4dfb-99e2-a08b836ba42a" />
+<img width="912" height="550" alt="INFO" src="https://github.com/user-attachments/assets/03637056-9d9b-4a57-8283-e260b08e85da" />
+<img width="912" height="551" alt="FUNKCE" src="https://github.com/user-attachments/assets/cadcc771-8e4d-48eb-960a-d5158d709919" />
+<img width="918" height="550" alt="FUNKCE 2" src="https://github.com/user-attachments/assets/2d08241b-e0c4-486c-a123-517ad3be3f9d" />
+<img width="910" height="548" alt="DTC OKK" src="https://github.com/user-attachments/assets/f0dbbeaa-beaa-4cc3-8bd5-e80044171fe1" />
+<img width="908" height="545" alt="DTC 12" src="https://github.com/user-attachments/assets/9bd33bb4-76d3-4297-9a67-7794c7062572" />
+<img width="905" height="543" alt="DPF REGENERACE" src="https://github.com/user-attachments/assets/9025777b-12b7-483e-9fc2-52886afdc45e" />
+<img width="901" height="544" alt="DPF PASSIVE" src="https://github.com/user-attachments/assets/41ce358b-cd58-4a6e-9852-a06750a52d88" />
+<img width="899" height="548" alt="DPF OK" src="https://github.com/user-attachments/assets/6e78020b-249d-4555-9a84-8618d177dc22" />
+<img width="904" height="554" alt="ADAPTACE" src="https://github.com/user-attachments/assets/09103569-e4a1-4a02-8ce1-c2b1a8183aad" />
+<img width="900" height="543" alt="444" src="https://github.com/user-attachments/assets/5e17361d-142f-4277-9b5b-f8e6bffe3d22" />
+<img width="911" height="543" alt="5" src="https://github.com/user-attachments/assets/fd0bd154-034f-425d-9e5b-b9f7009c1b84" />
+<img width="909" height="542" alt="4" src="https://github.com/user-attachments/assets/d20dc650-43ee-47d0-9045-6e9b1595a399" />
+<img width="902" height="541" alt="3" src="https://github.com/user-attachments/assets/198114e7-2ff9-4f1a-b777-17e19ed6cffa" />
+<img width="904" height="540" alt="2" src="https://github.com/user-attachments/assets/c0d531d5-6618-4d86-822f-76a6864858af" />
+<img width="904" height="545" alt="1" src="https://github.com/user-attachments/assets/07d5fdea-3e4a-49f8-9031-2483b166d742" />
+<img width="909" height="546" alt="TEST" src="https://github.com/user-attachments/assets/ee6bb8f0-2813-4831-b6ca-323d3d9c20d0" />
+
 ## 🔥 Что нового в версии v2.4 / What's New in Firmware v2.4
 
 ### 1. 📊 Главный экран (`1. DASH`), 4 уникальных 3D-циферблата и умные индикаторы
